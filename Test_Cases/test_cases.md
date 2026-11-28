@@ -418,3 +418,27 @@
 | TC-PY-001 | 確認 Python 已安裝並可呼叫 | 執行 `python --version` | 顯示 Python 版本 | Python 3.15.2 | PASS |
 | TC-PY-002 | 確認 Python Interpreter 能執行程式碼 | 執行 `python -c "print('Hello, Firmware Testing!')"` | 正確輸出指定文字 | Hello, Firmware Testing! | PASS |
 | TC-PY-003 | 確認 Python 能執行 .py 檔案 | 建立 hello.py 並執行 `python hello.py` | 正確顯示所有預期內容 | 正確顯示所有測試文字 | PASS |
+
+
+| 欄位 | 內容 |
+|---|---|
+| Test Case ID | TC-PY-004 |
+| Test Objective | 確認 Python 能建立變數並正確輸出儲存的資料 |
+| Preconditions | Python 環境正常，已建立 hello.py |
+| Test Steps | 1. 建立 int、float、str 變數 2. 使用 print() 輸出變數 3. 執行 Python 程式 |
+| Test Input | temperature=26.8、humidity=58.4、retry_count=3、wifi_status="Connected"、test_result="PASS" |
+| Expected Result | 所有變數的值均正確輸出 |
+| Actual Result | 待測試 |
+| Status | Not Executed |
+
+| 欄位 | 內容 |
+|---|---|
+| Test Case ID | TC-PY-005 |
+| Test Objective | 確認 Python 變數具有預期的資料型態 |
+| Preconditions | 已建立 temperature、humidity、retry_count、wifi_status、test_result 變數 |
+| Test Steps | 1. 使用 type() 查看變數型態 2. 執行程式 3. 確認輸出結果 |
+| Test Input | temperature=26.8、humidity=58.4、retry_count=3、wifi_status="Connected"、test_result="PASS" |
+| Expected Result | temperature、humidity 為 float；retry_count 為 int；wifi_status、test_result 為 str |
+| Actual Result | temperature=float、humidity=float、retry_count=int、wifi_status=str、test_result=str |
+| Status | PASS |
+
