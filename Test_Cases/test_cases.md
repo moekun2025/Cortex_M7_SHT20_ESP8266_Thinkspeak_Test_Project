@@ -414,7 +414,7 @@
 ---
 
 | Test Case ID | Test Objective | Test Steps | Expected Result | Actual Result | Status |
-|---|---|---|---|---|
+|---|---|---|---|---|---|
 | TC-PY-001 | 確認 Python 已安裝並可呼叫 | 執行 `python --version` | 顯示 Python 版本 | Python 3.15.2 | PASS |
 | TC-PY-002 | 確認 Python Interpreter 能執行程式碼 | 執行 `python -c "print('Hello, Firmware Testing!')"` | 正確輸出指定文字 | Hello, Firmware Testing! | PASS |
 | TC-PY-003 | 確認 Python 能執行 .py 檔案 | 建立 hello.py 並執行 `python hello.py` | 正確顯示所有預期內容 | 正確顯示所有測試文字 | PASS |
