@@ -16,6 +16,9 @@
 - 如某日未完成，先完成原任務，再依實際進度調整；不要為了追趕日期犧牲核心成果。
 - 完成任務與必要驗收優先於累積時數；少於預定時間但成果達標仍可標記完成。
 
+## 求職方向
+主要目標為韌體測試工程師；可延伸投遞產品測試／軟體工程師、RMA 測試工程師、GPU 伺服器產測軟體系統工程師等相近職務。運動控制與 Soft PLC 測試可作為進階方向，不要求在本計畫期間全面精通。
+
 ## 能力投資優先順序
 1. Python 自動化測試
 2. C 語言與程式除錯
@@ -24,18 +27,11 @@
 
 ---
 
-## 目前進度快照（更新至 2026/11/28）
-- **目前日期：** 2026/11/28（星期六）
-- **已確認完成的有效學習日：** Day 1–19；Day 18、Day 19均已完成。
-- **目前進度：** 第二階段 Python 與自動化測試入門；Day 19（11/28）Exception Handling 已完成，Step 1–7 PASS，最終測驗 3/3 全對。下一個任務為 Day 20（11/30）：安裝及認識 pySerial。
-- **Day 13成果：** Python 3.15.2已安裝；確認命令列 `-c` 與 `hello.py` 執行方式；完成練習 A–C及3題驗收，TC-PY-001～003 PASS。
-- **Day 14成果：** 變數、資料型態與運算子驗收 4/4，TC-PY-005實際輸出型態正確，已完成。
-- **Day 15成果：** if／elif／else、for、while、break、List及整合測試完成；TC-PY-006～013 PASS，驗收 5/5。
-- **Day 16成果：** 函式、參數、return、Tuple、多項測試整合與統計完成；TC-PY-014～019 PASS，驗收 5/5。
-- **Day 17成果：** List、Dictionary、Tuple及整合測試完成；TC-PY-020～028 PASS，驗收 3/3。
-- **Day 18成果：** Python 字串處理 Step 1–8 全部完成，最終測驗 3/3 全對。完成 UART 字串輸出與 `type` 確認、`float()` 型別轉換、溫度數值範圍判斷（55.8 判定 FAIL）、`strip()` 去除字串空白、使用 `split()` 依逗號及冒號切割資料，以及解析 Temperature／Humidity 欄位並完成 PASS 判斷。先前摘要僅記錄到 Step 1、Step 2待確認，與階段二後續實際紀錄不一致；依完整進度紀錄，Day 18已完成。
-- **Day 19成果：** Python Exception Handling Step 1–7 全部 PASS，最終測驗 3/3 全對，Day 19已完成，沒有未完成項目。練習涵蓋例外處理、錯誤資料逐筆處理後程式繼續執行、測試結果統計（Total 5／PASS 3／FAIL 2）、`IndexError`處理並輸出 `UART Data Format Error` 與 `Program Continues`，以及多筆資料整合測試摘要。Step 7初次輸出曾缺少前兩筆資料，但統計結果正確；使用者確認結果與預期一致後，該步更新為 PASS。先前摘要停留在 Step 3–5、誤列 Step 6未完成，是因進度摘要未同步後續紀錄；依最新階段二紀錄，Step 6、Step 7及最終測驗均已完成。
-- **Test Case進度：** 第一階段 TC-001～TC-006文件完成；TC-007～TC-014已草擬／整理，但需確認測試介面、UART擷取方式與硬體條件；尚未執行的硬體案例仍標示 NOT RUN。Python練習案例 TC-PY-001～003、TC-PY-005～028依各日紀錄通過；TC-PY-004未在目前進度資料中確認，不推定其狀態。
+## 目前進度快照（更新至 2026/12/06）
+- **目前日期：** 2026/12/06（星期一）
+- **已確認完成的有效學習日：** Day 1–25，共25個有效學習日
+- **目前進度：** 第二階段 Python 與自動化測試入門；Day 13–25均已完成。下一個任務為 Day 26：加入 Timeout 機制，處理 UART 無資料的情況。
+- **Test Case進度：** 第一階段 TC-001～TC-006文件完成；TC-007～TC-014已草擬／整理，但需確認測試介面、UART擷取方式與硬體條件；尚未執行的硬體案例仍標示 NOT RUN。Python練習案例已確認 TC-PY-001～003、TC-PY-005～028通過；Day 23的TC-PY-067～074 PASS；Day 24完成8筆資料格式整合測試（PASS 1／FAIL 7，結果符合預期；目前紀錄未提供對應TC-PY編號，因此不自行編列）；Day 25的TC-PY-081～085 PASS。TC-PY-004及未有明確紀錄的中間編號不推定狀態。
 - **時間配置：** 工作日約 1 小時（約30分鐘正式課程、15分鐘練習／驗收、15分鐘應用／紀錄）；星期六最多約 4 小時，依需求彈性安排；星期日休息。
 - **進度原則：** 不以日期推定任務完成；以學習、實作與驗收結果更新狀態。硬體測試、模擬與文件草擬分別記錄，不混為一談。
 
@@ -47,7 +43,7 @@
 | 階段 | 日期 | 有效日 | 核心目標 | 主要交付成果 | 目前狀態／備註 |
 |---|---|---:|---|---|---|
 | 第一階段 | 11/07–11/20 | 12 | 測試基礎與專案整理 | 系統架構、Test Plan、15–20 個案例 | 已完成學習階段；Day 1–12完成，文件／案例需持續補整；硬體 Test Case 尚未執行 |
-| 第二階段 | 11/21–12/11 | 18 | Python 自動化測試 | UART 自動接收、驗證、CSV 報告 | 進行中：Day 13–19已完成；下一個任務為 Day 20（11/30）pySerial |
+| 第二階段 | 11/21–12/11 | 18 | Python 自動化測試 | UART 自動接收、驗證、CSV 報告 | 進行中：Day 13–25已完成；下一項為Day 26 Timeout機制 |
 | 第三階段 | 12/12–01/01 | 18 | 異常與可靠度測試 | 異常案例、測試統計、問題分析報告 | 未開始 |
 | 第四階段 | 01/02–01/14 | 11 | Linux、Shell、Git、RTOS | 基本工具操作與概念筆記 | 未開始 |
 | 第五階段 | 01/15–01/25 | 9 | 專案整合與面試 | Git 專案、作品集、履歷 | 未開始 |
@@ -109,13 +105,13 @@
 | Day 16｜11/25 | Python 函式、參數、回傳值。 | 已完成；函式、參數、return、Tuple、多項測試整合與統計完成；TC-PY-014～019 PASS，驗收5/5 |
 | Day 17｜11/26 | Python List、Dictionary、Tuple。 | 已完成；List、Dictionary、Tuple及整合測試完成；TC-PY-020～028 PASS，驗收3/3 |
 | Day 18｜11/27 | Python 字串處理、split、strip、字串格式解析。 | 已完成；Step 1–8 PASS，最終測驗3/3全對；完成`type`確認、`float()`轉型、`strip()`、`split()`及Temperature／Humidity字串解析。 |
-| Day 19｜11/28 | Python Exception Handling，練習錯誤處理。 | 已完成；Step 1–7全部PASS，最終測驗3/3全對。完成例外處理、錯誤資料不中斷後續處理、PASS／FAIL統計、`IndexError`處理及整合測試摘要。 |
-| Day 20｜11/30 | 安裝及認識 pySerial，了解 COM Port 通訊。 | 未開始 |
-| Day 21｜12/01 | 使用 Python 開啟 COM Port、設定 Baud Rate。 | 未開始 |
-| Day 22｜12/02 | 接收 Cortex-M7 UART 傳輸資料。 | 未開始 |
-| Day 23｜12/03 | 解析 UART 資料中的 Device ID、Temperature、Humidity。 | 未開始 |
-| Day 24｜12/04 | 設計資料格式驗證，檢查欄位是否缺失或格式錯誤。 | 未開始 |
-| Day 25｜12/05 | 設計數值範圍驗證，判斷溫濕度是否符合預期條件。 | 未開始 |
+| Day 19｜11/28 | Python Exception Handling，練習錯誤處理。 | 已完成；Step 1–7全部PASS，最終測驗3/3全對。完成例外處理、錯誤資料不中斷後續處理、PASS／FAIL統計、`IndexError`處理及整合測試摘要。Step 7初次輸出缺前兩筆資料，但統計正確，經使用者確認後更新PASS。 |
+| Day 20｜11/30 | 安裝及認識 pySerial，了解 COM Port 通訊。 | 已完成；pySerial 3.5可用，使用COM3、115200 baud、8N1；Serial Port開啟及關閉測試均PASS。 |
+| Day 21｜12/01 | 使用 Python 開啟 COM Port、設定 Baud Rate。 | 已完成（實際驗收紀錄於12/02）；Step 1–7全部PASS。COM3設定115200、8N1、timeout=1，`is_open=True`；成功將Baudrate由115200改為9600並完成相關驗收。 |
+| Day 22｜12/02 | 接收 Cortex-M7 UART 傳輸資料。 | 已完成；獨立完成UART接收練習（不含欄位解析，欄位解析留Day 23）。`readline()`、bytes接收、`decode()`、timeout、持續接收、Ctrl+C中止及`finally`關閉Serial Port均PASS。實際訊息包含`Received: Link AP fail`、`Received: Start auto link`、`UART Receive Timeout`、`UART Receive Stopped`及`Serial Port Closed`。 |
+| Day 23｜12/03 | 解析 UART 資料中的 Device ID、Temperature、Humidity。 | 已完成；整合解析4筆資料，正常資料PASS 1；缺Humidity、Temperature=ERROR、Device ID=ABC123各FAIL，總計PASS 1／FAIL 3，結果均符合預期；TC-PY-067～074 PASS。 |
+| Day 24｜12/04 | 設計資料格式驗證，檢查欄位是否缺失或格式錯誤。 | 已完成；Step 1欄位數量驗證、Step 2欄位名稱驗證、Step 3冒號格式驗證及整合測試均完成。共測試8筆：PASS 1、FAIL 7，所有結果均符合預期。正常資料成功解析Device、Temperature及Humidity；異常資料可辨識欄位數量錯誤、Temperature欄位名稱錯誤、數值轉換失敗、缺少冒號、欄位名稱空白及欄位值空白。 |
+| Day 25｜12/05 | 設計數值範圍驗證，判斷溫濕度是否符合預期條件。 | 已完成；批次執行5筆數值範圍測試，PASS 1、FAIL 4，所有結果均符合預期；Step 5 PASS，建立TC-PY-081～085。 |
 | Day 26｜12/07 | 加入 Timeout 機制，處理 UART 無資料的情況。 | 未開始 |
 | Day 27｜12/08 | 將測試結果輸出成 CSV 檔案。 | 未開始 |
 | Day 28｜12/09 | 記錄測試時間、測試項目、PASS／FAIL 及錯誤原因。 | 未開始 |
@@ -265,7 +261,7 @@
 | 階段 | 日期 | 天數 | 核心成果 | 狀態／備註 |
 |---|---|---:|---|---|
 | 第一階段 | 11/07–11/20 | 12 | 測試基礎與專案文件 | 已完成學習階段（Day 1–12）；Test Case文件／案例仍需持續補整，硬體測試尚未執行 |
-| 第二階段 | 11/21–12/11 | 18 | Python 自動化測試 | 進行中：Day 19完成 |
+| 第二階段 | 11/21–12/11 | 18 | Python 自動化測試 | 進行中：Day 13–25已完成；下一項為Day 26 Timeout機制 |
 | 第三階段 | 12/12–01/01 | 18 | 異常及可靠度測試 | 未開始 |
 | 第四階段 | 01/02–01/14 | 11 | Linux、Shell、Git、RTOS | 未開始 |
 | 第五階段 | 01/15–01/25 | 9 | 作品集與面試準備 | 未開始 |
